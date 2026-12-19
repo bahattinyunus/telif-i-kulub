@@ -1,0 +1,198 @@
+# Te'lîf-i Kulûb — Yapılandırılmış Kavram Haritası
+# Bu dosya depodaki kavramların katmanlarını, ilişkilerini, sınır koşullarını ve temel referanslarını makine tarafından okunabilir biçimde tutar.
+
+meta:
+  baslik: "Te'lîf-i Kulûb Kavram Haritası"
+  surum: "1.0.0"
+  lisans: "CC BY 4.0"
+  depo: "https://github.com/bahattinyunus/telif-i-kulub"
+
+katmanlar:
+  - id: 0
+    ad: "İlke ve Referans"
+    merkez_soru: "İyilik hangi zeminde ve kime karşı anlamlıdır?"
+    kavramlar: ["ihsan", "rahmet", "adalet"]
+  - id: 1
+    ad: "Bireysel ve İlişkisel"
+    merkez_soru: "İlkeyi bozmadan önyargı ve gerilim nasıl yönetilir?"
+    kavramlar: ["telif-i-kulub", "mudara", "mudahene", "muahat", "futuvvet"]
+  - id: 2
+    ad: "Malî ve Kurumsal"
+    merkez_soru: "Maddi destek hangi şartlarda ve kimlere yönlendirilir?"
+    kavramlar: ["muellefe-i-kulub"]
+  - id: 3
+    ad: "Tarih, Siyaset ve Usûl"
+    merkez_soru: "Şartlar değiştiğinde uygulamanın biçimi nasıl okunur?"
+    kavramlar: ["istimalet", "makasid", "illet"]
+
+kavramlar:
+  - id: "telif-i-kulub"
+    ad: "Te'lîf-i Kulûb"
+    arapca: "تأليف القلوب"
+    katman: 1
+    tur: "Üst İlke ve Yöntem"
+    ozne: "Birey, topluluk veya yönetim"
+    arac:
+      - "İyilik ve ikram"
+      - "Yumuşak üslup ve nezaket"
+      - "Adalet ve yapıcı diyalog"
+    hedef: "İnsanlar arasındaki mesafeyi, önyargıyı ve düşmanlığı azaltarak sosyal bağ kurmak"
+    sinir_ve_risk: "Karşı tarafı manipüle etme veya çıkar aracı hâline getirme riski"
+    referanslar:
+      - "Enfâl, 8:63"
+      - "Fussilet, 41:34"
+      - "Âl-i İmrân, 3:159"
+      - "Mümtehine, 60:8"
+    belge: "docs/01-telif-ve-kavramsal-cerceve.md"
+
+  - id: "muellefe-i-kulub"
+    ad: "Müellefe-i Kulûb"
+    arapca: "المؤلفة قلوبهم"
+    katman: 2
+    tur: "Malî ve Hukukî Araç"
+    ozne: "Zekât yönetimi / kamu otoritesi"
+    arac:
+      - "Zekât payı (Tevbe, 9:60)"
+      - "Kamu hazinesi / fey (mezhep yorumlarına göre)"
+    hedef: "Yeni Müslümanları pekiştirmek, zararı veya düşmanlığı savmak, toplumsal barışı korumak"
+    sinir_ve_risk: "Şartlar değiştiği hâlde otomatik, keyfî veya siyasal çıkar amaçlı dağıtım"
+    referanslar:
+      - "Tevbe, 9:60"
+      - "Huneyn ve Safvan bin Ümeyye Vakası"
+      - "Hz. Ömer'in Payı Durdurma Kararı"
+    belge: "docs/02-muellefe-i-kulub.md"
+
+  - id: "ihsan"
+    ad: "İhsân"
+    arapca: "الإحسان"
+    katman: 0
+    tur: "Temel Ahlakî İlke"
+    ozne: "Birey"
+    arac:
+      - "Karşılıksız iyilik"
+      - "İşini en güzel ve özenli biçimde yapmak"
+    hedef: "Hakikat ve samimiyet ekseninde kalıcı fayda üretmek"
+    sinir_ve_risk: "Gösterişe (riyâ) veya başa kakmaya (menn) dönüşmesi"
+    referanslar:
+      - "Nahl, 16:90"
+      - "Bakara, 2:264"
+    belge: "docs/04-ihsan-muahat-futuvvet.md"
+
+  - id: "mudara"
+    ad: "Müdârâ"
+    arapca: "المداراة"
+    katman: 1
+    tur: "İlişkisel Yöntem"
+    ozne: "Birey / lider"
+    arac:
+      - "Yumuşak dil"
+      - "Ölçülü geçim ve dünyevî esneklik"
+    hedef: "İlkeyi koruyarak ilişkiyi, barışı ve iletişim kanalını sürdürmek"
+    sinir_ve_risk: "Ayarın kaçıp ilke tavizine (müdâhene) kayması"
+    referanslar:
+      - "Âl-i İmrân, 3:159"
+      - "İbn Hacer, Fethu'l-Bârî (Müdârâ-Müdâhene ayrımı)"
+    belge: "docs/03-mudara-ve-mudahene.md"
+
+  - id: "mudahene"
+    ad: "Müdâhene"
+    arapca: "المداهنة"
+    katman: 1
+    tur: "Sınır İhlali / Yerilen Tutum"
+    ozne: "Birey / lider"
+    arac:
+      - "İlke tavizi"
+      - "Yapay onay ve dalkavukluk"
+    hedef: "Kısa vadeli kabul, konfor veya dünyevî çıkar sağlamak"
+    sinir_ve_risk: "Hakikatten, adaletten ve ahlakî omurgadan kopuş"
+    referanslar:
+      - "Kalem, 68:9"
+    belge: "docs/03-mudara-ve-mudahene.md"
+
+  - id: "muahat"
+    ad: "Muâhât"
+    arapca: "المؤاخاة"
+    katman: 1
+    tur: "Toplumsal Entegrasyon Modeli"
+    ozne: "Topluluk (Ensar ve Muhacirler)"
+    arac:
+      - "Kardeşlik sözleşmesi"
+      - "Ortak sorumluluk ve somut paylaşım"
+    hedef: "Farklı köken ve sosyoekonomik geçmişe sahip grupları onurlu biçimde kaynaştırmak"
+    sinir_ve_risk: "Sürdürülebilir üretime geçmeden tek seferlik yardımda veya bağımlılıkta kalması"
+    referanslar:
+      - "Enfâl, 8:72-75"
+      - "Medine Muâhât Uygulaması"
+    belge: "docs/04-ihsan-muahat-futuvvet.md"
+
+  - id: "futuvvet"
+    ad: "Fütüvvet"
+    arapca: "الفتوة"
+    katman: 1
+    tur: "Karakter ve Meslek Ahlakı"
+    ozne: "Birey / esnaf ve topluluk"
+    arac:
+      - "Diğerkâmlık (îsâr)"
+      - "Affedicilik, kusur örtme ve misafirperverlik"
+    hedef: "Gündelik hayat ve ticarette güven ve dayanışma ağı örmek"
+    sinir_ve_risk: "Kuru bir retoriğe veya dışlayıcı grupçuluğa daralması"
+    referanslar:
+      - "Ahilik ve Fütüvvetnâme geleneği"
+    belge: "docs/04-ihsan-muahat-futuvvet.md"
+
+  - id: "istimalet"
+    ad: "İstimalet"
+    arapca: "استمالة"
+    katman: 3
+    tur: "Devlet ve Yönetim Politikası"
+    ozne: "Devlet / merkezî idare"
+    arac:
+      - "Ahdnâme ve inanç/mülkiyet güvencesi"
+      - "Vergi adaleti ve muafiyet"
+      - "Yerel unsurların entegrasyonu"
+    hedef: "Fethedilen veya yeni katılan halkın rızasını kazanarak kalıcı düzen kurmak"
+    sinir_ve_risk: "Sırf güç hesabına indirgenip adalet boyutunu kaybetmesi"
+    referanslar:
+      - "Halil İnalcık, Osmanlı İmparatorluğu'nda İstimalet"
+      - "1463 Bosna Ahdnâmesi"
+    belge: "docs/05-istimalet-politikasi.md"
+
+  - id: "makasid"
+    ad: "Makâsıd ve İllet"
+    arapca: "المقاصد والعلة"
+    katman: 3
+    tur: "Fıkıh Usûlü Çerçevesi"
+    ozne: "Müctehid / hukuk ve kamu otoritesi"
+    arac:
+      - "İllet tespiti"
+      - "Tahkîku'l-menât (vakıa analizi)"
+      - "Maslahat değerlendirmesi"
+    hedef: "Değişen tarihsel şartlarda hükmün gayesini ve adalet dengesini korumak"
+    sinir_ve_risk: "Metni dondurarak gayeyi kaybetmek veya bağlam adına metni tamamen buharlaştırmak"
+    referanslar:
+      - "Tevbe, 9:60"
+      - "Enfâl, 8:63"
+      - "Hz. Ömer İctihadı"
+    belge: "docs/06-makasid-ve-baglam-tartismasi.md"
+
+iliskiler:
+  - kaynak: "telif-i-kulub"
+    hedef: "muellefe-i-kulub"
+    iliski: "ust_ilke_alt_arac"
+    aciklama: "Müellefe-i kulûb, te'lîf-i kulûb şemsiyesi altında yer alan özel bir malî/hukukî zekât kategorisidir."
+  - kaynak: "mudara"
+    hedef: "mudahene"
+    iliski: "sinir_cizgisi"
+    aciklama: "Müdârâ ilkeyi koruyarak nezaket göstermek, müdâhene ise çıkar uğruna ilkeden taviz vermektir."
+  - kaynak: "ihsan"
+    hedef: "telif-i-kulub"
+    iliski: "ahlaki_zemin"
+    aciklama: "İhsân, te'lîf-i kulûb pratiğinin samimiyet ve kalite zeminini oluşturur."
+  - kaynak: "telif-i-kulub"
+    hedef: "istimalet"
+    iliski: "devlet_olcegine_yansima"
+    aciklama: "İstimalet, gönül kazanma ilkesinin devlet ve iskân politikası ölçeğindeki kurumsal uygulamasıdır."
+  - kaynak: "makasid"
+    hedef: "muellefe-i-kulub"
+    iliski: "usul_denetimi"
+    aciklama: "İllet ve tahkîku'l-menât ilkeleri, müellefe-i kulûb kaleminin değişen şartlarda nasıl uygulanacağını belirler."
